@@ -13,11 +13,11 @@ return {
 	---@module 'obsidian'
 	opts = {
 		dir = "~/Documents/obsidian", -- no need to call 'vim.fn.expand' here
-		templates = {
-			folder = "/templates",
-			date_format = "%Y-%m-%d-%a",
-			time_format = "%H:%M",
-		},
+		-- templates = {
+		-- 	folder = "/templates",
+		-- 	date_format = "%Y-%m-%d-%a",
+		-- 	time_format = "%H:%M",
+		-- },
 		legacy_commands = false,
 		-- see below for full list of options 👇
 	},

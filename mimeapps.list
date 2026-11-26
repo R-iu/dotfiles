@@ -37,6 +37,8 @@ x-scheme-handler/http=zen.desktop
 x-scheme-handler/https=zen.desktop
 x-scheme-handler/mihomo=sparkle.desktop
 x-scheme-handler/sparkle=sparkle.desktop
+x-scheme-handler/opencode=ai.opencode.desktop.desktop
+x-scheme-handler/codex=chatgpt.desktop
 
 [Added Associations]
 application/json=vim.desktop;
@@ -59,7 +61,7 @@ image/svg+xml=zen.desktop;vim.desktop;firefox.desktop;imv.desktop;
 image/webp=swayimg.desktop;
 inode/directory=obsidian.desktop;thunar.desktop;
 text/html=zen.desktop;
-text/markdown=vim.desktop;
+text/markdown=md.obsidian.Obsidian.desktop;nvim.desktop;vim.desktop;
 text/plain=vim.desktop;
 text/x-csrc=org.gnome.TextEditor.desktop;gvim.desktop;vim.desktop;
 video/mp4=vlc.desktop;com.github.huluti.Curtail.desktop;mpv.desktop;
@@ -70,6 +72,8 @@ x-scheme-handler/clash-verge=clash-verge.desktop;
 x-scheme-handler/file=thunar.desktop;
 x-scheme-handler/http=zen.desktop;firefox.desktop;
 x-scheme-handler/https=zen.desktop;firefox.desktop;
+application/vnd.oasis.opendocument.text=org.pwmt.zathura-pdf-poppler.desktop;org.gnome.Nautilus.desktop;
+x-scheme-handler/opencode=ai.opencode.desktop.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop;
 
 [Removed Associations]
-

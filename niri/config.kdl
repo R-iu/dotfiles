@@ -270,6 +270,8 @@ window-rule {
     open-floating true
 }
 debug {
+    // Expose screen-capture services while retaining the existing TTY auto-login.
+    dbus-interfaces-in-non-session-instances
     honor-xdg-activation-with-invalid-serial
 }
 
@@ -294,7 +296,7 @@ spawn-at-startup "dms" "run"
 spawn-at-startup "fcitx5" "-d"
 spawn-sh-at-startup "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=niri & /usr/lib/xdg-desktop-portal-gnome"
 spawn-at-startup "~/.config/niri/shorin-niri/scripts/screenshot-sound.sh"
-spawn-at-startup "dms" "ipc" "call" "lock" "lock"
+// DMS locks itself via lockAtStartup; a separate startup IPC command races UI extraction.
 include "shorin-niri/rule.kdl"
 include "shorin-niri/supertab.kdl"
 

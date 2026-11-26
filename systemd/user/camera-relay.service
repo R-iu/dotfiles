@@ -1,0 +1,20 @@
+[Unit]
+Description=Camera Relay (on-demand libcamera to v4l2loopback)
+After=pipewire.service wireplumber.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/camera-relay start --on-demand
+ExecStop=/usr/local/bin/camera-relay stop
+Restart=on-failure
+RestartSec=5
+Environment=LIBCAMERA_IPA_CONFIG_PATH=/home/riu/.config/libcamera/ipa
+Environment=LD_LIBRARY_PATH=/tmp/opencode/libcamera-ov02c10-helper/install/lib
+Environment=GST_PLUGIN_PATH=/tmp/opencode/libcamera-ov02c10-helper/install/lib/gstreamer-1.0
+Environment=LIBCAMERA_IPA_MODULE_PATH=/tmp/opencode/libcamera-ov02c10-helper/install/lib/libcamera/ipa
+
+
+Environment=LIBCAMERA_SOFTISP_MODE=cpu
+
+[Install]
+WantedBy=default.target

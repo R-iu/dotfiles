@@ -1,0 +1,13 @@
+[Unit]
+Description=Hermes Agent Discord
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/start-hermes-discord.sh --watch
+Restart=always
+RestartSec=30
+TimeoutStartSec=180
+
+[Install]
+WantedBy=default.target

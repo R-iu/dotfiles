@@ -1,0 +1,13 @@
+onboarding = false
+
+[terminal]
+default_shell = "/usr/bin/fish"
+
+[keys]
+prefix = "ctrl+s"
+
+[ui]
+status_indicators = "symbols"
+
+[ui.toast]
+delivery = "system"

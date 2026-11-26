@@ -70,6 +70,8 @@ alias d="lazydocker"
 alias gpr="git pull --recurse-submodules"
 alias gcr="git clone --recurse-submodules"
 
+alias cls="clear"
+
 # uv lazy config
 function uvi --wraps uv --description 'alias uvi= uv init'
     uv init $argv

@@ -48,6 +48,24 @@
           "niri": {}
         }
       }
+    },
+    {
+      "id": "auto_6be5207",
+      "name": "",
+      "outputs": {
+        "winit": {
+          "mode": "1434x1792@60.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Flipped180",
+          "vrr": false,
+          "disabled": false,
+          "niri": {}
+        }
+      }
     }
   ]
 }

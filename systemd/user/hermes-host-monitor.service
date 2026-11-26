@@ -1,0 +1,12 @@
+[Unit]
+Description=Hermes host monitor bridge
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/hermes-host-monitor.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

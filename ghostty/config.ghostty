@@ -7,7 +7,7 @@ background-opacity = 0.8
 background-blur = false
 unfocused-split-opacity = 0.7
 resize-overlay = never
-custom-shader = "~/.config/ghostty/shader/shader.glsl"
+#custom-shader = "~/.config/ghostty/shader/shader.glsl"
 
 theme = Catppuccin Macchiato
 window-padding-x = 12
